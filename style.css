@@ -1,0 +1,13 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 8vw;
+  background: #12355b;
+  color: #f7f9fc;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+h1 { font-size: clamp(3rem, 12vw, 8rem); line-height: 0.95; margin-bottom: 2rem; }
+p { font-size: 1.4rem; border-left: 6px solid #ffc43d; padding-left: 1rem; }
+.small { font-size: 1rem; margin-top: 1rem; opacity: 0.8; }
